@@ -1,0 +1,40 @@
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: true
+
+media_folder: "public/media"
+public_folder: "/media"
+
+collections:
+  - name: "portfolio"
+    label: "Portfolio"
+    files:
+      - name: "site_content"
+        label: "Site Content"
+        file: "src/content/portfolio.json"
+        format: "json"
+        fields:
+          - label: "Site Meta"
+            name: "siteMeta"
+            widget: "object"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Tagline", name: "tagline", widget: "string" }
+              - { label: "Footer Text", name: "footerText", widget: "string" }
+          - label: "Media Items"
+            name: "mediaItems"
+            widget: "list"
+            summary: "{{fields.title}} ({{fields.type}})"
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - label: "Type"
+                name: "type"
+                widget: "select"
+                options: ["image", "video"]
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Description", name: "description", widget: "string", required: false }
+              - { label: "Source", name: "src", widget: "image" }
+              - { label: "Video MIME Type", name: "mimeType", widget: "string", required: false, hint: "Example: video/mp4" }
+              - { label: "Poster Image", name: "poster", widget: "image", required: false }

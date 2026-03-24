@@ -1,0 +1,32 @@
+{
+  "siteMeta": {
+    "name": "Your Name",
+    "tagline": "Photographs, moving image, and selected works.",
+    "footerText": "For inquiries: your-email@example.com"
+  },
+  "mediaItems": [
+    {
+      "id": "photo-01",
+      "type": "image",
+      "title": "Night Window",
+      "description": "35mm, 2026",
+      "src": "/media/night-window.jpg"
+    },
+    {
+      "id": "photo-02",
+      "type": "image",
+      "title": "House Study",
+      "description": "Digital, 2025",
+      "src": "/media/house-study.jpg"
+    },
+    {
+      "id": "video-01",
+      "type": "video",
+      "title": "Loop One",
+      "description": "Single-channel video, 00:24",
+      "src": "/media/loop-one.mp4",
+      "mimeType": "video/mp4",
+      "poster": "/media/loop-one-poster.jpg"
+    }
+  ]
+}
